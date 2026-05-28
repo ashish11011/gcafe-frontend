@@ -2,6 +2,7 @@
 
 import { revalidatePath } from 'next/cache';
 
+// this should be in .env, for now i am storing this hard coded to make it live.
 const API_BASE = 'https://gcafe-backend.vercel.app';
 
 export interface Cafe {
